@@ -79,7 +79,6 @@ Today:
 TODO:
 - turn svg's into buttons
 - see if i can give the countries their colour through an json file, and not through css
-- 
 
 ## 06.18.2015
 
